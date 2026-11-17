@@ -1,11 +1,11 @@
 # flowforms
 
-Beautiful CFD visualization for the [vonkarman](https://github.com/alejandro-soto-franco/vonkarman)
+CFD visualisation for the [vonkarman](https://github.com/alejandro-soto-franco/vonkarman)
 (periodic-grid pseudospectral Navier-Stokes) and [cartan](https://github.com/alejandro-soto-franco/cartan)
 (Riemannian/DEC manifold) solvers.
 
 flowforms consumes a single canonical VTK/PVD interchange emitted by both solvers
-and exposes one uniform data model, so the same code drives gridded torus data and
+and exposes one uniform data model. The same code drives gridded torus data and
 curved triangulated manifolds.
 
 ## Status
