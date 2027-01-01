@@ -1,17 +1,16 @@
 # flowforms
 
-CFD visualisation for the [vonkarman](https://github.com/alejandro-soto-franco/vonkarman)
-(periodic-grid pseudospectral Navier-Stokes) and [cartan](https://github.com/alejandro-soto-franco/cartan)
-(Riemannian/DEC manifold) solvers.
+![Python · VTK](https://img.shields.io/badge/Python-VTK-365987?style=flat-square)
 
-flowforms consumes a single canonical VTK/PVD interchange emitted by both solvers
-and exposes one uniform data model. The same code drives gridded torus data and
-curved triangulated manifolds.
+Read a single simulation frame or a time series from VTK and PVD files. The same `Frame` and `Series` interfaces accept periodic grids from [vonkarman](https://github.com/alejandro-soto-franco/vonkarman) and triangulated surfaces from [Cartan](https://github.com/alejandro-soto-franco/cartan).
+
+<img src="docs/readme/example.png" alt="Energy decays exponentially and enstrophy oscillates between 1 and 1.5 over 50 samples." width="610">
+
+The [plotting test](tests/test_figures_plots.py) constructs 50 synthetic samples between $t=0$ and $t=5$. Both series are dimensionless. [Figure source](docs/readme/example.tex)
 
 ## Status
 
-Foundation layer: the `Frame`/`Series` loader over the VTK/PVD interchange.
-Figure, cinema, and composite-animation tracks are planned.
+The package includes snapshot and time-series readers. The [figure tests](tests/test_figures_plots.py) exercise the decay and spectrum plots and check PNG, PDF and SVG export.
 
 ## Install
 
